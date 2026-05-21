@@ -1,0 +1,23 @@
+
+spring:
+  application:
+    name: spring-boot-feature
+  threads:
+    virtual:
+      enabled: true
+
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+myapp:
+  info: "Testing App"
+  version: 1
+  debug: true
+  port: ${server.port}
+
+
+server:
+  port: 8080
